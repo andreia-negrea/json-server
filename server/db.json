@@ -1,0 +1,195 @@
+{
+
+  "restaurants": [
+
+    {
+      "id": 1,
+      "name": "La Bella Italia",
+      "cuisine": "Italian",
+      "address": "Downtown, Main Street",
+      "startHour": "11:00",
+      "endHour": "22:30",
+      "priceLevel": 2,
+      "description": "A cozy Italian trattoria specializing in handmade pasta, wood-fired pizza, and seasonal antipasti. Expect classic recipes, warm service, and a relaxed dining room that works for both casual lunches and date nights.",
+      "imageUrl": "/restaurants/restaurant1.jpg"
+    },
+
+    {
+      "id": 2,
+      "name": "Tokyo Ramen House",
+      "cuisine": "Japanese",
+      "address": "Midtown, 5th Avenue",
+      "startHour": "11:30",
+      "endHour": "21:30",
+      "priceLevel": 1,
+      "description": "Modern ramen bar with slow-simmered broths, handmade noodles, and small plates inspired by izakaya culture. Quick service, bold flavors, and a menu designed for repeat visits.",
+     "imageUrl": "/restaurants/restaurant2.jpg"
+    },
+
+    {
+      "id": 3,
+      "name": "Saffron Spice",
+      "cuisine": "Indian",
+      "address": "Old Town, River Road",
+      "startHour": "11:00",
+      "endHour": "22:00",
+      "priceLevel": 2,
+      "description": "Indian kitchen featuring regional curries, tandoor specialties, and fragrant rice dishes. Spice levels are adjustable, and the menu balances comforting classics with a few bolder, house-style creations.",
+      "imageUrl": "/restaurants/restaurant3.jpg"
+    },
+
+    {
+
+      "id": 4,
+      "name": "The Grill Master",
+      "cuisine": "American",
+      "adress": "Uptown, Park Lane",
+      "startHour": "12:00",
+      "endHour": "23:00",
+      "priceLevel": 3,
+      "description": "A modern grill house serving premium steaks, smoky ribs, and classic sides. Known for big portions, strong flavors, and a lively atmosphere that peaks in the evening.",
+      "imageUrl": "/restaurants/restaurant4.jpg"
+    },
+
+    {
+      "id": 5,
+      "name": "Green Garden",
+      "cuisine": "Vegetarian",
+      "address": "City Center, Oak Street",
+      "startHour": "10:00",
+      "endHour": "20:30",
+      "priceLevel": 2,
+      "description": "Plant-based comfort food with fresh, seasonal ingredients. The menu focuses on vibrant bowls, hearty mains, and lighter options that still feel satisfying.",
+      "imageUrl": "/restaurants/restaurant5.jpg"
+    },
+
+    {
+
+      "id": 6,
+
+      "name": "Casa del Mar",
+      "cuisine": "Seafood",
+      "address": "Harbor District, Pier Avenue",
+      "startHour": "12:00",
+      "endHour": "22:00",
+      "priceLevel": 4,
+      "description": "Seafood-focused dining with a raw bar, grilled fish, and Mediterranean-inspired plates. Ideal for special occasions, with a calm ambience and a menu built around quality ingredients.",
+      "imageUrl": "/restaurants/restaurant6.jpg"
+    }
+  ],
+    "reviews": [
+
+    {
+      "id": 1,
+      "restaurantId": 1,
+      "authorName": "John Smith",
+      "rating": 5,
+      "review": "The pasta tasted homemade and the sauce had that slow-cooked depth. Service was friendly without hovering. Great spot for a relaxed evening.",
+      "createdAt": "2026-01-12T19:18:00.000Z"
+    },
+
+    {
+      "id": 2,
+      "restaurantId": 1,
+      "authorName": "Sarah Johnson",
+      "rating": 4,
+      "review": "Really enjoyed the pizza crust and the appetizers. It got a bit busy around 8 PM, but the food made up for the short wait.",
+      "createdAt": "2026-01-08T20:06:00.000Z"
+    },
+
+    {
+      "id": 3,
+      "restaurantId": 1,
+      "authorName": "Emma Brown",
+      "rating": 5,
+      "review": "Perfect comfort food. The tiramisu was light and not overly sweet. I’d come back just for dessert.",
+      "createdAt": "2026-01-06T18:45:00.000Z"
+    },
+ 
+    {
+
+      "id": 1,
+      "restaurantId": 2,
+      "authorName": "Alex Brown",
+      "rating": 5,
+      "review": "Rich broth, noodles had a great bite, and the toppings were fresh. This is the kind of place you crave on cold days.",
+      "createdAt": "2026-01-11T12:20:00.000Z"
+    },
+
+    {
+      "id": 2,
+      "restaurantId": 2,
+      "authorName": "Maya Patel",
+      "rating": 4,
+      "review": "Loved the ramen and the quick service. I’d like a bit more spice option variety, but overall it was excellent.",
+      "createdAt": "2026-01-07T13:05:00.000Z"
+    },
+    {
+
+      "id": 1,
+      "restaurantId": 3,
+      "authorName": "Michael Wilson",
+      "rating": 5,
+      "review": "Flavors were on point and the spice level was handled well. The naan was warm and soft, and the curry tasted fresh and aromatic.",
+      "createdAt": "2026-01-10T20:10:00.000Z"
+    },
+ 
+    {
+      "id": 1,
+      "restaurantId": 4,
+      "authorName": "Liam Davis",
+      "rating": 4,
+      "review": "Great ribs and solid sides. Portions are big and the grill flavor comes through. A bit loud during peak hours, but fun atmosphere.",
+      "createdAt": "2026-01-09T21:30:00.000Z"
+    },
+
+    {
+      "id": 2,
+      "restaurantId": 4,
+      "authorName": "Olivia Garcia",
+      "rating": 5,
+      "review": "Steak was cooked exactly as requested and the seasoning was perfect. The staff handled a busy night really well.",
+      "createdAt": "2026-01-05T19:55:00.000Z"
+    },
+ 
+    {
+      "id": 1,
+      "restaurantId": 5,
+      "authorName": "Noah Miller",
+      "rating": 4,
+      "review": "Surprisingly hearty for vegetarian food. The bowl had great texture and balance. Would love to see more rotating seasonal specials.",
+      "createdAt": "2026-01-08T11:40:00.000Z"
+    },
+
+    {
+      "id": 2,
+      "restaurantId": 5,
+      "authorName": "Sophia Lee",
+      "rating": 5,
+      "review": "Fresh, bright flavors and really satisfying. The place feels calm and clean. Great lunch option if you want something lighter but filling.",
+      "createdAt": "2026-01-04T12:12:00.000Z"
+    },
+ 
+    {
+      "id": 1,
+      "restaurantId": 6,
+      "authorName": "Daniel Thompson",
+      "rating": 5,
+      "review": "Everything felt high quality—from the raw bar to the grilled fish. Great for a special dinner. The ambience is calm and polished.",
+      "createdAt": "2026-01-11T20:45:00.000Z"
+    },
+
+    {
+      "id": 2,
+      "restaurantId": 6,
+      "authorName": "Isabella Martinez",
+      "rating": 4,
+      "review": "Excellent seafood and a nice wine selection. Slightly pricey, but the quality is there. The staff recommendations were helpful.",
+      "createdAt": "2026-01-03T19:10:00.000Z"
+
+    }
+  ]
+
+}
+
+ 
